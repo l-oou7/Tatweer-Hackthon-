@@ -1,5 +1,5 @@
 # Tatweer-Hackthon-
-Saqi is a WhatsApp assistant for Al Dhafra farmers facing salty wells. Send a photo of a salinity reading and get Arabic advice on watering, mixing well water, or salt-tolerant crops. Every reading feeds a live salinity map of the region.
+Our platform is a WhatsApp assistant for Al Dhafra farmers facing salty wells. Send a photo of a salinity reading and get Arabic advice on watering, mixing well water, or salt-tolerant crops. Every reading feeds a live salinity map of the region.
 
 The problem
 Most of Abu Dhabi's groundwater goes to farms. One study found that agriculture in the emirate uses 71% of the groundwater, and 80% of that waters palm trees. 
